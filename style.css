@@ -665,3 +665,5 @@ h1{
   .hero-profile-card>.photo-placeholder{position:absolute;top:26px;right:22px;width:62px;height:74px;aspect-ratio:auto;border-radius:10px;object-fit:cover;object-position:50% 15%}
   .hero-profile-card .profile-heading{padding-right:80px}
 }
+/* 29: body letter-spacing */
+.profile-description,.career-summary,.career-details li,.strength-card p,.project-main p,.project-note,.project-details li,.project-collaboration p,.award-organization,.award-project,.education-row span,.profile-facts strong,.profile-metrics span,.project-highlight,.specialty-tag,.certification-card small,.contact-copy p{letter-spacing:-.01em}
