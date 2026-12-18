@@ -52,6 +52,10 @@ const showCopyToast = (message) => {
 document.querySelectorAll('[data-copy-value]').forEach((copyTarget) => {
   copyTarget.addEventListener('click', async (event) => {
     if (copyTarget.tagName === 'A') event.preventDefault();
+    if (copyTarget.dataset.tel && window.matchMedia('(pointer: coarse)').matches) {
+      window.location.href = `tel:${copyTarget.dataset.tel}`;
+      return;
+    }
     const value = copyTarget.dataset.copyValue || '';
     const copied = await copyText(value);
     if (!copied) return;
