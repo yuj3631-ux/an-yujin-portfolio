@@ -265,7 +265,8 @@ h1{
 .projects-section .project-order-3{order:3}
 .projects-section .project-order-4{order:4}
 .projects-section .project-order-4{margin-top:18px}
-.projects-section .more-projects{order:5}
+.projects-section .project-order-5{order:5}
+.projects-section .more-projects{order:6}
 .portfolio-layout{display:grid;grid-template-columns:minmax(0,1fr) 170px;grid-template-areas:"content nav";gap:54px;align-items:start}
 .portfolio-content{grid-area:content;min-width:0}
 .section-nav{grid-area:nav;position:sticky;top:104px;display:flex;flex-direction:column;gap:8px;padding-top:116px;align-self:start;justify-self:end}
