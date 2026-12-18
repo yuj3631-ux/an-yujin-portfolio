@@ -386,7 +386,8 @@ h1{
   color:var(--muted);
   word-break:keep-all;
 }
-.project-collaboration{margin-top:20px}
+.project-collaboration{margin-top:20px;display:flex;flex-wrap:wrap;gap:12px 40px}
+.project-fact{min-width:0}
 .project-collaboration h4{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:14px;line-height:1.4;letter-spacing:-.04em}
 .project-collaboration h4 span{font-size:15px;line-height:1}
 .project-collaboration p{font-size:13px;line-height:1.55;color:var(--muted);word-break:keep-all}
