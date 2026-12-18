@@ -386,6 +386,8 @@ h1{
   color:var(--muted);
   word-break:keep-all;
 }
+.project-note{display:inline-flex;align-items:flex-start;gap:6px;margin-top:12px;font-size:13px;line-height:1.5;color:var(--muted);word-break:keep-all}
+.project-note::before{content:"";flex:none;margin-top:.58em;width:6px;height:6px;border-radius:50%;background:var(--primary)}
 .project-collaboration{margin-top:20px;display:flex;flex-wrap:wrap;gap:12px 40px}
 .project-fact{min-width:0}
 .project-collaboration h4{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:14px;line-height:1.4;letter-spacing:-.04em}
