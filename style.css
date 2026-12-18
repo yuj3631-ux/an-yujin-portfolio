@@ -185,7 +185,7 @@ h1{
   font-weight:600;
   color:#000;
 }
-.hero-title,.profile-description,.contact-copy{word-break:keep-all}
+.hero-title,.profile-description,.contact-copy,.career-company span{word-break:keep-all}
 .action-meta{font-size:11px;color:var(--muted);letter-spacing:0}
 .project-action .nav-icon{width:13px;height:13px}
 .headline-link{display:inline-block;width:.76em;height:.76em;margin:0 .05em;vertical-align:-.03em;fill:currentColor;stroke:none}
