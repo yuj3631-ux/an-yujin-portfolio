@@ -274,7 +274,7 @@ h1{
 .section-nav{grid-area:nav;position:sticky;top:104px;display:flex;flex-direction:column;gap:8px;padding-top:116px;align-self:start;justify-self:end}
 .section-nav a{width:134px;padding:11px 14px;border-radius:999px;color:var(--muted);font-size:12px;letter-spacing:-.04em;transition:.2s ease}
 .section-nav a:hover{color:var(--primary);background:var(--soft)}
-.section-nav a.is-active{background:#111;color:#fff;font-weight:600}
+.section-nav a.is-active{background:var(--soft);color:var(--primary);font-weight:600}
 .section-nav .back-to-top{margin-top:20px;text-align:center;border:1px solid var(--line);background:#FFFFFF;color:var(--muted)}
 .section-nav .back-to-top:hover{background:var(--card);color:var(--primary)}
 .section-head{
