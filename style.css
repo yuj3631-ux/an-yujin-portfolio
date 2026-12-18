@@ -660,3 +660,8 @@ h1{
   from{opacity:0;transform:translateY(14px)}
   to{opacity:1;transform:none}
 }
+@media (max-width:720px){
+  .hero-profile-card{position:relative}
+  .hero-profile-card>.photo-placeholder{position:absolute;top:26px;right:22px;width:62px;height:74px;aspect-ratio:auto;border-radius:10px;object-fit:cover;object-position:50% 15%}
+  .hero-profile-card .profile-heading{padding-right:80px}
+}
