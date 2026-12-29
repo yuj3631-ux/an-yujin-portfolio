@@ -666,3 +666,5 @@ h1{
 }
 /* 29: body letter-spacing */
 .profile-description,.career-summary,.career-details li,.strength-card p,.project-main p,.project-note,.project-details li,.project-collaboration p,.award-organization,.award-project,.education-row span,.profile-facts strong,.profile-metrics span,.project-highlight,.specialty-tag,.certification-card small,.contact-copy p{letter-spacing:-.01em}
+
+@media (max-width:980px){.pc-br{display:none}}
