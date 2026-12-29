@@ -666,3 +666,12 @@ h1{
 }
 /* 29: body letter-spacing */
 .profile-description,.career-summary,.career-details li,.strength-card p,.project-main p,.project-note,.project-details li,.project-collaboration p,.award-organization,.award-project,.education-row span,.profile-facts strong,.profile-metrics span,.project-highlight,.specialty-tag,.certification-card small,.contact-copy p{letter-spacing:-.01em}
+
+/* profile metrics beside the role line (desktop) */
+@media (min-width:981px){
+  .profile-info{display:grid;grid-template-columns:minmax(0,1fr) auto}
+  .profile-info>*{grid-column:1/-1}
+  .profile-info>.profile-heading{grid-row:1}
+  .profile-info>.profile-metrics{grid-row:1;grid-column:2;align-self:end;padding:0 0 20px}
+}
+.profile-metrics span{color:#4b5260}
