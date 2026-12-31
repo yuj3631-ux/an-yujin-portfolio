@@ -674,3 +674,9 @@ h1{
 @media (max-width:720px){
   .keyword-list>span{flex:0 0 auto;max-width:100%;white-space:nowrap}
 }
+
+/* mobile card order */
+@media (max-width:720px){
+  .project-period{order:-1;margin-bottom:-8px}
+  .project-controls{flex-direction:column-reverse}
+}
